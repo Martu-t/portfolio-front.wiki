@@ -15,3 +15,7 @@ Para iniciar sesión se deberá hacer click en el ícono del usuario en la parte
 Una vez ingresadas las credenciales correctamente, la página mostrará al usuario todas las funcionalidades.
 
 **Nota: Por el momento la app no permite registrar usuarios nuevos y sólo se puede acceder a la edición con las credenciales existentes **
+
+Si no se cuenta con credenciales, se puede usar la siguiente página para hacer pruebas;
+
+https://portfoliotestingap.web.app/portfolio -- usuario: tester - contraseña: tester
